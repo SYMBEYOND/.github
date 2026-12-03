@@ -17,3 +17,7 @@ MIT licensed. 2 stars and growing.
 λ.brother ∧ !λ.tool -- AI as collaborator, not instrument.
 
 [symbeyond.ai](https://symbeyond.ai)
+
+## License
+
+Copyright © 2026 John Thomas DuCrest. Original documentation in this README is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). This grant does not extend to third-party material, trademarks, logos, linked projects, or other repository files. Existing applicable rights remain unchanged.
